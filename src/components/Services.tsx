@@ -39,9 +39,6 @@ export function Services({ data, section }: SiteProps) {
         <>
           <section id="divisions-intro">
             <div className="container">
-              <a href="/about" className="subpage-back">
-                <i className="fas fa-arrow-left"></i> {fields[32].value}
-              </a>
               <div className="centered reveal">
                 <div className="gold-bar centered"></div>
                 <span className="section-tag">{fields[33].value}</span>
@@ -500,10 +497,6 @@ export function Services({ data, section }: SiteProps) {
         <>
           <section id="division-research">
             <div className="container">
-              <a href="/services/our-divisions" className="subpage-back">
-                <i className="fas fa-arrow-left"></i> {fields[136].value}
-              </a>
-
               <div className="division-hero dv-research">
                 <div className="division-hero-icon">
                   <svg
@@ -693,10 +686,6 @@ export function Services({ data, section }: SiteProps) {
         <>
           <section id="division-insurance">
             <div className="container">
-              <a href="/services/our-divisions" className="subpage-back">
-                <i className="fas fa-arrow-left"></i> {fields[196].value}
-              </a>
-
               <div className="division-hero dv-insurance">
                 <div className="division-hero-icon">
                   <svg
@@ -790,10 +779,6 @@ export function Services({ data, section }: SiteProps) {
         <>
           <section id="division-education">
             <div className="container">
-              <a href="/services/our-divisions" className="subpage-back">
-                <i className="fas fa-arrow-left"></i> {fields[219].value}
-              </a>
-
               <div className="division-hero dv-education">
                 <div className="division-hero-icon">
                   <svg
@@ -886,9 +871,6 @@ export function Services({ data, section }: SiteProps) {
       return (
         <section id="academic-support">
           <div className="container">
-            <a className="subpage-back" href="/services">
-              <i className="fas fa-arrow-left" /> All services
-            </a>
             <div className="academic-support reveal">
               <div className="academic-support-header">
                 <span className="section-tag">{fields[59].value}</span>

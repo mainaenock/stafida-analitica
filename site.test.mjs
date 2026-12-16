@@ -104,6 +104,20 @@ test('media stays private until published and can be withdrawn',async()=>{
   assert.equal((await call(path)).status,404);
 });
 
+test('media downloads preserve bytes returned as a D1 BLOB array', async () => {
+  const bytes = [255, 216, 255, 0, 128, 42];
+  const mediaEnv = {
+    INBOX_TOKEN: env.INBOX_TOKEN,
+    DB: {prepare: () => ({bind: () => ({first: async () => ({type: 'image/jpeg', bytes})})})},
+  };
+  const request = new Request(`${url}/api/media/${crypto.randomUUID()}`, {
+    headers: {Authorization: `Bearer ${env.INBOX_TOKEN}`},
+  });
+  const response = await worker.fetch(request, mediaEnv, {});
+  assert.equal(response.status, 200);
+  assert.deepEqual(new Uint8Array(await response.arrayBuffer()), Uint8Array.from(bytes));
+});
+
 
 test('redirects old pages and keeps their saved text editable', async()=>{
   const {legacySections, publicPages} = await import('./site-routes.mjs');
@@ -187,6 +201,24 @@ test('Next routes and historical URLs resolve to the same pages with working sty
   }
 });
  
+test('each section links to the overview and all sibling topics with one current page', async () => {
+  const {subpages} = await import('./site-routes.mjs');
+  for (const parent of ['about', 'services']) {
+    const paths = ['/' + parent, ...subpages.filter(item => item.parent === parent)
+      .map(item => '/' + parent + '/' + item.slug)];
+    for (const path of paths) {
+      const html = readFileSync('out' + path + '.html', 'utf8');
+      const nav = html.match(/<nav class="section-nav"[^>]*>(.*?)<\/nav>/s)?.[1];
+      assert.ok(nav, path);
+      const links = [...nav.matchAll(/<a href="([^"]+)"([^>]*)>/g)];
+      assert.deepEqual(links.map(link => link[1]), paths);
+      assert.deepEqual(links.filter(link => link[2].includes('aria-current="page"'))
+        .map(link => link[1]), [path]);
+    }
+  }
+  assert.doesNotMatch(readFileSync('out/index.html', 'utf8'), /class="section-nav"/);
+});
+
 test('directories link to individual topics and keep the long sections off the overview', async () => {
   const {subpages} = await import('./site-routes.mjs');
   for (const parent of ['services','about']) {

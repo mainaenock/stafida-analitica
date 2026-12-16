@@ -8,7 +8,7 @@ export default defineConfig({
     assets: { htmlHandling: "none", runWorkerFirst: true },
     env: {
       ASSETS: bindings.assets(),
-      DB: bindings.d1({name:"stafida-enquiries"}),
+      DB: bindings.d1({ id: "df550060-7e34-46de-bbff-3069493f6711" }),
       INBOX_TOKEN: bindings.secret()
     }
   }

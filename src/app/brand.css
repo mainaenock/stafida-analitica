@@ -511,6 +511,17 @@ main :is(h1,h2,h3,h4,p,li,.rate,.person,.offer,.addon-name){overflow-wrap:anywhe
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  /* Crossfade between documents where supported, including history navigation. */
+  @view-transition { navigation: auto; }
+
+  /* The content also enters on direct visits, keeping the sticky header still. */
+  @keyframes page-enter {
+    from { opacity: .25; translate: 0 14px; }
+  }
+  #main-content {
+    animation: page-enter 460ms var(--motion-ease);
+  }
+
   .restored-hero .hero-image {
     top: -12%;
     height: 124%;
@@ -574,6 +585,66 @@ main :is(h1,h2,h3,h4,p,li,.rate,.person,.offer,.addon-name){overflow-wrap:anywhe
     position: static; width: 100%; grid-column: 1 / -1;
     min-width: 0; background: white; box-shadow: none; margin-bottom: .6rem;
   }
+}
+
+/* Keep the section links within reach, including on long service pages. */
+body:has(.section-nav) { overflow-x: clip; }
+html:has(.section-nav) { scroll-padding-top: 9.5rem; }
+.header:has(.section-nav) { border-bottom: 0; }
+.header:has(.section-nav) .header-inner { position: relative; z-index: 1; }
+.section-nav {
+  --tab-surface: var(--paper);
+  display: flex; justify-content: center;
+  background: #086b66; color: white;
+  padding-top: .5rem;
+}
+.section-links {
+  position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr);
+  width: 100%; max-width: 80rem;
+  overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+}
+.section-links a {
+  position: relative; display: grid; place-items: center;
+  min-height: 3.25rem; padding: .35rem 1rem;
+  font: 620 clamp(.81rem, 1.2vw, .95rem)/1.2 var(--body);
+  text-align: center; text-wrap: balance; scroll-snap-align: start;
+}
+.section-links a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.section-links a[aria-current] { color: var(--navy); font-weight: 760; }
+.section-label { position: relative; z-index: 1; }
+.section-curve {
+  --edge: .75rem;
+  position: absolute; inset: 0 var(--edge); pointer-events: none;
+  background: var(--tab-surface); border-radius: 1.25rem 1.25rem 0 0;
+}
+.section-curve::before, .section-curve::after {
+  content: ""; position: absolute; bottom: 0; width: calc(var(--edge) + 1px); height: var(--edge);
+  background: radial-gradient(circle at 0 0, transparent calc(var(--edge) - 1px), var(--tab-surface) var(--edge));
+}
+.section-curve::before { right: calc(100% - 1px); }
+.section-curve::after { left: calc(100% - 1px); transform: scaleX(-1); }
+.section-nav button { display: grid; place-items: center; flex: 0 0 2.25rem; color: white; }
+.section-nav button:disabled { opacity: .35; cursor: default; }
+.section-nav :focus-visible { outline: 2px solid var(--gold2); outline-offset: -4px; z-index: 1; }
+.section-nav a:focus-visible { border-radius: 1.25rem 1.25rem 0 0; }
+.section-nav a:focus-visible .section-curve { z-index: -1; }
+.section-nav:has(a[href="/services"][aria-current]) { --tab-surface: var(--deep); }
+.section-links a[href="/services"][aria-current] { color: var(--gold2); }
+.section-nav:has(a[href="/about/our-advantage"][aria-current]) { --tab-surface: var(--light); }
+@media (max-width: 920px) {
+  .section-links { grid-auto-columns: 25%; }
+}
+@media (max-width: 760px) {
+  .header:has(.section-nav) .navigation { inset-inline: calc(-1 * var(--page-gutter)); }
+  .section-links a { padding-inline: .65rem; }
+  .section-curve { --edge: .45rem; border-radius: 1rem 1rem 0 0; }
+}
+@media (max-width: 550px) {
+  .section-links { grid-auto-columns: calc(100% / 3); }
+}
+@media (max-width: 359px) {
+  .section-links { grid-auto-columns: 50%; }
 }
 
 /* Keep the two directories short and the whole card tappable. */
@@ -654,7 +725,7 @@ main :is(h1,h2,h3,h4,p,li,.rate,.person,.offer,.addon-name){overflow-wrap:anywhe
 .division-cta-band .btn-outline { color: white; border-color: #c3d6ec; }
 .division-cta-band .btn-outline:hover { background: white; color: var(--deep); }
 #academic-support .academic-support { margin-top: 0; }
-main section:has(.subpage-back) { padding-block: 28px 40px; }
+.header:has(.section-nav) + main > section:first-child:not(#services, #about-hub) { padding-block: 28px 40px; }
 main #divisions-intro { padding-bottom: 22px; }
 .division-hero { margin: 0 0 32px; }
 .topic-forward { display: inline-flex; align-items: center; gap: .6rem; color: var(--green); font-weight: 700; padding-block: .7rem; }

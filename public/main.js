@@ -69,6 +69,51 @@ function syncMobileLayout() {
 narrow.addEventListener('change', syncMobileLayout);
 syncMobileLayout();
 
+const sectionNav = document.querySelector('.section-nav');
+if (sectionNav) {
+  const strip = sectionNav.querySelector('.section-links');
+  const current = strip.querySelector('[aria-current="page"]');
+  const [previous, next] = sectionNav.querySelectorAll('button');
+
+  function updateArrows() {
+    previous.disabled = strip.scrollLeft <= 1;
+    next.disabled = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 1;
+  }
+
+  function fitSections() {
+    previous.hidden = next.hidden = strip.scrollWidth <= strip.clientWidth + 1;
+    // Only scroll the strip. Deep links and restored page positions stay intact.
+    strip.scrollLeft = current.offsetLeft - (strip.clientWidth - current.offsetWidth) / 2;
+    updateArrows();
+  }
+
+  function step(direction) {
+    strip.scrollBy({
+      left: direction * current.offsetWidth,
+      behavior: motion.matches ? 'instant' : 'smooth'
+    });
+  }
+  previous.addEventListener('click', () => step(-1));
+  next.addEventListener('click', () => step(1));
+  strip.addEventListener('scroll', updateArrows, { passive: true });
+  fitSections();
+  new ResizeObserver(fitSections).observe(sectionNav);
+
+  // Slide from the previous topic even when cross-document transitions are unavailable.
+  const from = window.navigation?.activation?.from?.url || document.referrer;
+  const source = from && [...strip.children].find(link => link.href === from.split(/[?#]/)[0]);
+  if (source && source !== current && !motion.matches && current.animate) {
+    const curve = current.querySelector('.section-curve');
+    const distance = source.offsetLeft - current.offsetLeft;
+    const timing = { duration: 380, easing: 'cubic-bezier(.2,.65,.3,1)' };
+    curve.animate([{ transform: 'translateX(' + distance + 'px)' }, { transform: 'none' }], timing);
+    const activeColor = getComputedStyle(current).color;
+    const idleColor = getComputedStyle(source).color;
+    source.animate([{ color: activeColor }, { color: idleColor }], timing);
+    current.animate([{ color: idleColor }, { color: activeColor }], timing);
+  }
+}
+
 const packageTabs = document.querySelectorAll('[data-package-tab]');
 if (packageTabs.length) {
   function showPackage() {

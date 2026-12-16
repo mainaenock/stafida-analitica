@@ -1,5 +1,5 @@
 import { subpages } from "../../site-routes.mjs";
-import { ChevronDown, Mail, Phone } from "lucide-react";
+import { ChevronDown, ChevronLeft, ChevronRight, Mail, Phone } from "lucide-react";
 import { Home } from "./Home";
 import { About } from "./About";
 import { Services } from "./Services";
@@ -45,7 +45,41 @@ function Brand() {
   );
 }
 
-function Header({ page, section }: { page: PageKey; section?: string }) {
+type NavigationProps = { page: PageKey; section?: string };
+
+function SectionNavigation({ page, section }: NavigationProps) {
+  const topics = subpages.filter((item) => item.parent === page);
+  if (!topics.length) return null;
+
+  const overview = { slug: "", label: page === "about" ? "About Us" : "All Services" };
+  return (
+    <nav className="section-nav" aria-label={labels[page] + " sections"}>
+      <button type="button" aria-label="Show previous sections" hidden>
+        <ChevronLeft size={18} />
+      </button>
+      <div className="section-links">
+        {[overview, ...topics].map(({ slug, label }) => {
+          const current = slug === (section ?? "");
+          return (
+            <a
+              key={slug}
+              href={slug ? `/${page}/${slug}` : `/${page}`}
+              aria-current={current ? "page" : undefined}
+            >
+              {current && <span className="section-curve" aria-hidden="true" />}
+              <span className="section-label">{label}</span>
+            </a>
+          );
+        })}
+      </div>
+      <button type="button" aria-label="Show next sections" hidden>
+        <ChevronRight size={18} />
+      </button>
+    </nav>
+  );
+}
+
+function Header({ page, section }: NavigationProps) {
   return (
     <header className="header">
       <div className="wrap header-inner">
@@ -108,6 +142,7 @@ function Header({ page, section }: { page: PageKey; section?: string }) {
           Get a Proposal
         </a>
       </div>
+      <SectionNavigation page={page} section={section} />
     </header>
   );
 }

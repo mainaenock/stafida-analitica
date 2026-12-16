@@ -41,27 +41,6 @@ section{padding:80px 24px}
 .gold-bar{width:50px;height:3px;background:var(--gold);margin:0 0 14px;border-radius:2px}
 .centered .gold-bar{margin:0 auto 14px}
 
-.subpage-nav{background:var(--navy);border-bottom:3px solid var(--gold)}
-.subpage-nav-inner{
-  max-width:1280px;margin:0 auto;padding:0 24px;
-  display:flex;align-items:center;gap:4px;overflow-x:auto;
-  scrollbar-width:none;
-}
-.subpage-nav-inner::-webkit-scrollbar{display:none}
-.subpage-nav-link{
-  flex-shrink:0;padding:14px 16px;font-size:13px;font-weight:600;
-  color:rgba(255,255,255,.6);white-space:nowrap;border-bottom:3px solid transparent;
-  margin-bottom:-3px;transition:all var(--transition);
-}
-.subpage-nav-link:hover{color:#fff}
-.subpage-nav-link.active{color:var(--gold2);border-bottom-color:var(--gold2)}
-.subpage-back{
-  display:inline-flex;align-items:center;gap:6px;
-  font-size:13px;font-weight:600;color:var(--green);margin-bottom:18px;
-}
-.subpage-back i{font-size:11px}
-.subpage-back:hover{color:var(--green2)}
-
 .about-hub-grid{
   display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:50px;
 }
@@ -932,8 +911,14 @@ table.dt td.hl{color:var(--gold2);font-weight:700;font-family:var(--body)}
 @media(max-width:1024px){
   .services-grid{grid-template-columns:1fr 1fr}
   .stats-grid{grid-template-columns:1fr 1fr}
-  .about-strip-inner{grid-template-columns:1fr 1fr;gap:20px}
+  .about-strip{padding:clamp(18px,4vw,36px) 4px}
+  .about-strip-inner{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+  .strip-item{padding:0 3px}
+  .strip-item ~ .strip-item{border-left:1px solid var(--border)}
   .strip-divider{display:none}
+  .strip-icon{font-size:clamp(18px,5vw,28px);margin-bottom:6px}
+  .strip-num{font-size:clamp(20px,5.9vw,30px);overflow-wrap:anywhere}
+  .strip-label{font-size:clamp(10.8px,2.9vw,13px);line-height:1.25;text-wrap:balance;overflow-wrap:anywhere}
   .footer-top{grid-template-columns:1fr 1fr;gap:30px}
   .footer-highlights{grid-template-columns:1fr 1fr}
   .hero-stats{display:none}
@@ -962,7 +947,6 @@ table.dt td.hl{color:var(--gold2);font-weight:700;font-family:var(--body)}
   .form-group.full{grid-column:span 1}
   .slide-content{padding:0 20px}
   .slide-heading{font-size:28px}
-  .about-strip-inner{grid-template-columns:1fr 1fr}
   .team-grid{grid-template-columns:1fr 1fr}
   .consultants-grid{grid-template-columns:1fr}
 }
@@ -971,7 +955,6 @@ table.dt td.hl{color:var(--gold2);font-weight:700;font-family:var(--body)}
   .included-grid{grid-template-columns:1fr}
   .footer-top{grid-template-columns:1fr}
   .footer-highlights{grid-template-columns:1fr}
-  .about-strip-inner{grid-template-columns:1fr 1fr}
   .hero-dots{bottom:16px}
   .team-grid{grid-template-columns:1fr}
 }
@@ -1090,8 +1073,6 @@ html{scroll-padding-top:92px}
   table.dt td:last-child::before{content:"Silver rate  ";font-weight:400;color:#dae1ed}
   .pkg-tab{width:100%}
   .scale-row{flex-wrap:wrap;gap:6px}
-  .subpage-nav-inner{padding-inline:12px;scrollbar-width:thin}
-  .subpage-nav-link{padding:13px 10px}
   .form-group select{padding-inline:8px}
   .contact-form-card{padding:18px 14px}
   .contact-detail{flex-wrap:wrap}

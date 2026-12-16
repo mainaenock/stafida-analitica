@@ -69,7 +69,8 @@ export async function manage(request,env,authorized){
     }
     const file=await env.DB.prepare('SELECT type, bytes FROM site_files WHERE id=?').bind(path.slice(11)).first();
     if(!file)return fail(404,'Not found');
-    return new Response(file.bytes,{headers:{'Content-Type':file.type,'X-Content-Type-Options':'nosniff',
+    const body = Array.isArray(file.bytes) ? Uint8Array.from(file.bytes) : file.bytes;
+    return new Response(body,{headers:{'Content-Type':file.type,'X-Content-Type-Options':'nosniff',
       'Cache-Control':'private, no-store','Content-Security-Policy':"default-src 'none'; sandbox",
       ...(file.type==='application/pdf'?{'Content-Disposition':'attachment; filename="Stafida-report.pdf"'}:{})}});
   }

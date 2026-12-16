@@ -8,9 +8,6 @@ export function About({ data, section }: SiteProps) {
         <>
           <section id="overview">
             <div className="container">
-              <a href="/about" className="subpage-back">
-                <i className="fas fa-arrow-left"></i> {fields[17].value}
-              </a>
               <div className="about-intro-row">
                 <div className="reveal" style={{ maxWidth: "700px" }}>
                   <div className="gold-bar"></div>
@@ -410,9 +407,6 @@ export function About({ data, section }: SiteProps) {
         <>
           <section id="foundation">
             <div className="container">
-              <a href="/about" className="subpage-back">
-                <i className="fas fa-arrow-left"></i> {fields[22].value}
-              </a>
               <div className="reveal" style={{ maxWidth: "700px" }}>
                 <div className="gold-bar"></div>
                 <span className="section-tag">{fields[23].value}</span>
@@ -476,9 +470,6 @@ export function About({ data, section }: SiteProps) {
         <>
           <section id="mission">
             <div className="container">
-              <a href="/about" className="subpage-back">
-                <i className="fas fa-arrow-left"></i> {fields[36].value}
-              </a>
               <div className="reveal" style={{ maxWidth: "760px" }}>
                 <div className="gold-bar"></div>
                 <span className="section-tag">{fields[37].value}</span>
@@ -519,9 +510,6 @@ export function About({ data, section }: SiteProps) {
         <>
           <section id="objective">
             <div className="container">
-              <a href="/about" className="subpage-back">
-                <i className="fas fa-arrow-left"></i> {fields[42].value}
-              </a>
               <div className="reveal" style={{ maxWidth: "760px" }}>
                 <div className="gold-bar"></div>
                 <span className="section-tag">{fields[43].value}</span>
@@ -562,9 +550,6 @@ export function About({ data, section }: SiteProps) {
         <>
           <section id="core-values">
             <div className="container">
-              <a href="/about" className="subpage-back">
-                <i className="fas fa-arrow-left"></i> {fields[48].value}
-              </a>
               <div className="centered reveal">
                 <div className="gold-bar centered"></div>
                 <span className="section-tag">{fields[49].value}</span>
@@ -624,9 +609,6 @@ export function About({ data, section }: SiteProps) {
         <>
           <section id="why">
             <div className="container">
-              <a href="/about" className="subpage-back">
-                <i className="fas fa-arrow-left"></i> {fields[64].value}
-              </a>
               <div className="centered reveal">
                 <div className="gold-bar centered"></div>
                 <span className="section-tag">{fields[65].value}</span>
