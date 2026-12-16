@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Stafida Analytica Limited",
+  "alternateName": "Stafida Analytica",
+  "url": "https://www.stafidaanalytica.com/",
+  "logo": "https://www.stafidaanalytica.com/assets/logo.png",
+  "image": "https://www.stafidaanalytica.com/assets/logo.png",
+  "description": "A multidisciplinary analytics and knowledge solutions firm delivering research, actuarial, insurance, and education services across Kenya and Africa.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Upper Hill, Nairobi",
+    "addressLocality": "Nairobi",
+    "postalCode": "00100",
+    "postOfficeBoxNumber": "161",
+    "addressCountry": "KE"
+  },
+  "telephone": "+254727262321",
+  "email": "info@stafidaanalytica.com",
+  "sameAs": [
+    "https://www.facebook.com/profile.php?id=61583480368098",
+    "https://x.com/StafidaLtd",
+    "https://www.linkedin.com/in/stafida-analytica-limited/",
+    "https://www.instagram.com/stafidaanalyticalimited/",
+    "https://www.youtube.com/@stafidaanalytica2464"
+],
+  "areaServed": {
+    "@type": "Country",
+    "name": "Kenya"
+  },
+  "priceRange": "KSh 80,000 - KSh 250,000,000+",
+  "knowsAbout": [
+    "Market Research",
+    "Opinion Polling",
+    "Monitoring and Evaluation",
+    "Data Analytics",
+    "Actuarial Consulting",
+    "Insurance Advisory",
+    "Academic Tutoring"
+  ]
+}

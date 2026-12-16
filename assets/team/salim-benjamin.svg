@@ -1,0 +1,14 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad-salim-benjamin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9922A"/>
+      <stop offset="100%" stop-color="#E5AE45"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#grad-salim-benjamin)"/>
+  <circle cx="150" cy="150" r="140" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="2"/>
+  <!-- abstract person silhouette -->
+  <circle cx="150" cy="118" r="42" fill="rgba(255,255,255,.13)"/>
+  <path d="M 70 250 Q 70 175 150 175 Q 230 175 230 250 Z" fill="rgba(255,255,255,.13)"/>
+  <text x="150" y="168" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="58" font-weight="800" fill="#ffffff" opacity="0.95">SB</text>
+</svg>

@@ -1,0 +1,19 @@
+CREATE TABLE IF NOT EXISTS enquiries (
+  id TEXT PRIMARY KEY,
+  received TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  name TEXT NOT NULL,
+  email TEXT NOT NULL COLLATE NOCASE,
+  org TEXT NOT NULL,
+  phone TEXT NOT NULL,
+  service TEXT NOT NULL,
+  pkg TEXT NOT NULL,
+  msg TEXT NOT NULL,
+  status TEXT NOT NULL DEFAULT 'New'
+);
+CREATE INDEX IF NOT EXISTS submission_time ON enquiries(email, received);
+CREATE TABLE IF NOT EXISTS page_views (
+  day TEXT NOT NULL,
+  page TEXT NOT NULL,
+  views INTEGER NOT NULL,
+  PRIMARY KEY(day, page)
+);

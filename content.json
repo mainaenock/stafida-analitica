@@ -1,0 +1,2108 @@
+{
+  "people": [
+    {
+      "id": "person-0",
+      "name": "Kipkoech Ezrah, PhD(c)",
+      "role": "Chief Executive Officer & Founder",
+      "bio": "Actuarial scientist overseeing all divisions — research & intelligence, actuarial & insurance, education & training, and statistics & data analytics. BSc Actuarial Science with IT (JOOUST), BSc Computer Science (University of the People, USA), MSc Actuarial Science (Maseno University), continuing PhD in Actuarial Science (University of Nairobi).",
+      "image": "assets/team/kipkoech-ezrah.jpg",
+      "group": "Leadership",
+      "published": true
+    },
+    {
+      "id": "person-1",
+      "name": "Kering Mike",
+      "role": "Head of Research & Intelligence",
+      "bio": "Leads SARID's survey design, field operations, and data analytics. BSc Computer Science and BSc Actuarial Science, with certification in statistics and analytics.",
+      "image": "assets/team/kering-mike.svg",
+      "group": "Leadership",
+      "published": true
+    },
+    {
+      "id": "person-2",
+      "name": "Aaron Kemei",
+      "role": "Head of Actuarial & Insurance",
+      "bio": "Oversees risk modeling, actuarial consultancy, and insurance advisory services. BSc and MSc Actuarial Science, with two professional actuarial papers passed (CT1 and CT2).",
+      "image": "assets/team/aaron-kemei.svg",
+      "group": "Leadership",
+      "published": true
+    },
+    {
+      "id": "person-3",
+      "name": "Salim Benjamin",
+      "role": "Head of Education & Training",
+      "bio": "Leads the Stafida Student Centre's tutoring and mentorship programs. Optometrist and educationalist with 13+ years of experience mentoring students.",
+      "image": "assets/team/salim-benjamin.svg",
+      "group": "Leadership",
+      "published": true
+    },
+    {
+      "id": "person-4",
+      "name": "Dr. Apaka Rangita",
+      "role": "Statistical & Data Analytics Consultant",
+      "bio": "Senior Lecturer, Department of Mathematics and Actuarial Science, Maseno University.",
+      "image": "assets/team/apaka-rangita.jpg",
+      "group": "Consultants",
+      "published": true
+    },
+    {
+      "id": "person-5",
+      "name": "Ndege Naomi",
+      "role": "Actuarial & Risk Consultant",
+      "bio": "Member, Institute and Faculty of Actuaries, and Society of Actuaries.",
+      "image": "assets/team/ndege-naomi.svg",
+      "group": "Consultants",
+      "published": true
+    },
+    {
+      "id": "person-6",
+      "name": "Fancy Kemboi",
+      "role": "Monitoring & Evaluation Consultant",
+      "bio": "Diploma in Management, specializing in Monitoring and Evaluation.",
+      "image": "assets/team/fancy-kemboi.svg",
+      "group": "Consultants",
+      "published": true
+    },
+    {
+      "id": "person-7",
+      "name": "Nickolus Festus",
+      "role": "GIS & Spatial Analysis Consultant",
+      "bio": "BSc in Spatial Planning and Environmental Engineering.",
+      "image": "assets/team/nickolus-festus.svg",
+      "group": "Consultants",
+      "published": true
+    },
+    {
+      "id": "person-8",
+      "name": "Calvince Majiwa",
+      "role": "Education & Curriculum Consultant",
+      "bio": "BSc and MSc Actuarial Science. Tutor and lecturer, Kabarak University.",
+      "image": "assets/team/calvince-majiwa.svg",
+      "group": "Consultants",
+      "published": true
+    },
+    {
+      "id": "person-9",
+      "name": "Boniface Kenneth",
+      "role": "Financial & Investment Consultant",
+      "bio": "BSc Actuarial Science, Diploma in Insurance. Claims analyst and underwriter.",
+      "image": "assets/team/boniface-kenneth.svg",
+      "group": "Consultants",
+      "published": true
+    }
+  ],
+  "tiers": [
+    {
+      "id": "bronze",
+      "name": "Bronze Package",
+      "headline": "The Ward Snapshot",
+      "summary": "Best for fast, budget-conscious market validation or political popularity checks.",
+      "price": "KSh 80,000 – 120,000",
+      "details": "100 – 150 respondents\nMax 15 questions\nQuantitative CAPI surveys\n2 Enumerators + Remote Supervisor\n3 – 5 Days",
+      "deliverables": "Cleaned Dataset (Excel / CSV)\nBasic Automated PDF Chart Summary\nKey Insights & Observations",
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "silver",
+      "name": "Silver Package",
+      "headline": "The Ward Deep Dive",
+      "summary": "Best for businesses launching products, opening branches or analyzing competitors.",
+      "price": "KSh 180,000 – 280,000",
+      "details": "250 – 300 respondents\nMax 25 questions\nQuantitative Surveys + 1 FGD\n4 Enumerators + 1 Supervisor\n7 – 10 Days",
+      "deliverables": "Verified Dataset with GPS Map Markers\nPowerPoint Presentation with Local Insights\nExecutive Summary with Recommendations\nConsumer Behavior & Spend Analysis",
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "gold",
+      "name": "Gold Package",
+      "headline": "The Ward Intelligence Suite",
+      "summary": "Best for corporate enterprises, NGOs and governance projects requiring high-precision data.",
+      "price": "KSh 350,000 – 550,000+",
+      "details": "400 – 500 respondents\nMax 40 questions\nQuant Surveys + 2 FGDs + KIIs\n6 Enumerators + Supervisor + QA Auditor\n14 – 21 Days",
+      "deliverables": "Interactive Power BI / Tableau Dashboard\nFull Analytical Report with Cross-Tabulations\nAudio Recordings & Transcripts\nGIS Mapping & Strategic Recommendations",
+      "featured": false,
+      "published": true
+    }
+  ],
+  "regions": [
+    {
+      "id": "county",
+      "name": "Countywide Packages",
+      "summary": "Coverage: 5 – 20+ wards within one county",
+      "rates": "Bronze County | KSh 600K – 1.5M\nSilver County | KSh 1.5M – 4M\nGold County | KSh 4M – 10M+",
+      "published": true
+    },
+    {
+      "id": "inter-county",
+      "name": "Inter-County Packages",
+      "summary": "Coverage: 2 – 10 counties simultaneously",
+      "rates": "Bronze Inter-County | KSh 1.2M – 5M\nSilver Inter-County | KSh 5M – 20M\nGold Inter-County | KSh 20M – 60M+",
+      "published": true
+    },
+    {
+      "id": "national",
+      "name": "National Packages",
+      "summary": "Coverage: 15 – 47 counties nationwide",
+      "rates": "Bronze National | KSh 8M – 15M\nSilver National | KSh 20M – 50M\nGold National | KSh 60M – 250M+",
+      "published": true
+    }
+  ],
+  "discounts": [
+    {
+      "id": "discount-0",
+      "name": "1 Ward",
+      "discount": "0% (Baseline)",
+      "price": "KSh 220,000",
+      "published": true
+    },
+    {
+      "id": "discount-1",
+      "name": "2 – 4 Wards",
+      "discount": "10% OFF",
+      "price": "KSh 198,000",
+      "published": true
+    },
+    {
+      "id": "discount-2",
+      "name": "5 – 9 Wards",
+      "discount": "20% OFF",
+      "price": "KSh 176,000",
+      "published": true
+    },
+    {
+      "id": "discount-3",
+      "name": "10+ Wards (Sub-County / County)",
+      "discount": "30% OFF",
+      "price": "KSh 154,000",
+      "published": true
+    }
+  ],
+  "extras": [
+    {
+      "id": "extra-0",
+      "name": "Additional Focus Group Discussion",
+      "price": "KSh 25K – 50K",
+      "published": true
+    },
+    {
+      "id": "extra-1",
+      "name": "Power BI / Tableau Dashboard (Advanced)",
+      "price": "KSh 100K – 500K",
+      "published": true
+    },
+    {
+      "id": "extra-2",
+      "name": "GIS Mapping & Spatial Analysis",
+      "price": "KSh 50K – 300K",
+      "published": true
+    },
+    {
+      "id": "extra-3",
+      "name": "Audio Transcription & Translation",
+      "price": "KSh 20K – 100K",
+      "published": true
+    },
+    {
+      "id": "extra-4",
+      "name": "Enumerator Training Workshop",
+      "price": "KSh 30K – 150K",
+      "published": true
+    },
+    {
+      "id": "extra-5",
+      "name": "Photography / Videography",
+      "price": "KSh 20K – 100K",
+      "published": true
+    },
+    {
+      "id": "extra-6",
+      "name": "Media / Public Release Report",
+      "price": "KSh 50K – 200K",
+      "published": true
+    },
+    {
+      "id": "extra-7",
+      "name": "Custom Research Design & Tailored Solutions",
+      "price": "On Request",
+      "published": true
+    }
+  ],
+  "reports": [
+    {
+      "id": "nairobi-markets",
+      "title": "Emerging Consumer Trends in Nairobi's Urban Markets: A Multi-Ward Intelligence Report",
+      "category": "Market Research",
+      "date": "2025-06-01",
+      "summary": "A deep-dive analysis of consumer behavior, spending patterns, and brand perception across 10 wards in Nairobi County, combining quantitative CAPI surveys with qualitative focus group data to provide actionable intelligence for businesses operating in Kenya's capital.",
+      "body": "",
+      "url": "",
+      "image": "",
+      "published": true
+    },
+    {
+      "id": "public-sentiment",
+      "title": "Public Sentiment Analysis: Governance Satisfaction Trends Across 5 Counties",
+      "category": "Political Research",
+      "date": "2025-05-01",
+      "summary": "",
+      "body": "",
+      "url": "",
+      "image": "",
+      "published": true
+    },
+    {
+      "id": "impact-assessment",
+      "title": "Impact Assessment Methodology: Best Practices for NGO Program Evaluation in East Africa",
+      "category": "M&E Services",
+      "date": "2025-04-01",
+      "summary": "",
+      "body": "",
+      "url": "",
+      "image": "",
+      "published": true
+    },
+    {
+      "id": "insurance-gaps",
+      "title": "Insurance Penetration Gaps in Kenya: Opportunities for SME Coverage Solutions",
+      "category": "Actuarial Insights",
+      "date": "2025-03-01",
+      "summary": "",
+      "body": "",
+      "url": "",
+      "image": "",
+      "published": true
+    },
+    {
+      "id": "cbc-transition",
+      "title": "CBC Transition Impact: How Academic Support Bridges the Learning Gap",
+      "category": "Education",
+      "date": "2025-02-01",
+      "summary": "",
+      "body": "",
+      "url": "",
+      "image": "",
+      "published": true
+    }
+  ],
+  "pages": {
+    "about": {
+      "title": "About Us | Stafida Analytica Limited",
+      "description": "Learn about Stafida Analytica Limited's foundation, mission, objective, core values, divisions, and advantage.",
+      "fields": [
+        {
+          "label": "Label",
+          "value": "About Stafida Analytica"
+        },
+        {
+          "label": "Main heading",
+          "value": "Get to Know Us"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Explore who we are, what we stand for, and how we're structured — across seven key areas."
+        },
+        {
+          "label": "Subheading",
+          "value": "Company Overview"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Who we are as a multidisciplinary analytics and knowledge institution."
+        },
+        {
+          "label": "Subheading",
+          "value": "Our Foundation"
+        },
+        {
+          "label": "Paragraph",
+          "value": "The structure and rigor our name and institution are built on."
+        },
+        {
+          "label": "Subheading",
+          "value": "Mission"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Why we exist and who we serve through our work."
+        },
+        {
+          "label": "Subheading",
+          "value": "Objective"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Where we're headed as a leading African analytics firm."
+        },
+        {
+          "label": "Subheading",
+          "value": "Core Values"
+        },
+        {
+          "label": "Paragraph",
+          "value": "The principles guiding every engagement we deliver."
+        },
+        {
+          "label": "Subheading",
+          "value": "Our Divisions"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Research & Intelligence, Insurance & Actuarial, and Education."
+        },
+        {
+          "label": "Subheading",
+          "value": "Our Advantage"
+        },
+        {
+          "label": "Paragraph",
+          "value": "What sets Stafida Analytica apart from single-discipline firms."
+        },
+        {
+          "label": "Link text",
+          "value": "Back to About Overview"
+        },
+        {
+          "label": "Label",
+          "value": "Company Overview · Who We Are"
+        },
+        {
+          "label": "Main heading",
+          "value": "A Multidisciplinary Analytics & Knowledge Institution"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Stafida Analytica Limited bridges the gap between data, decision-making, risk management, and knowledge development — with deep grassroots networks across Kenya and a commitment to international quality standards."
+        },
+        {
+          "label": "Paragraph",
+          "value": "We operate as one integrated institution across three core divisions — Research & Intelligence, Insurance & Actuarial, and Education & Capacity Development — unified by a shared mission to deliver African intelligence at global standards."
+        },
+        {
+          "label": "Link text",
+          "value": "Back to About Overview"
+        },
+        {
+          "label": "Label",
+          "value": "Our Foundation"
+        },
+        {
+          "label": "Main heading",
+          "value": "Built on Structure, Rigor & Purpose"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Stafida Analytica is built on two complementary pillars — disciplined structure and analytical rigor — unified by a shared mission to deliver African intelligence at global standards."
+        },
+        {
+          "label": "Subheading",
+          "value": "Built for African Intelligence at Global Standards"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Our name reflects who we are:"
+        },
+        {
+          "label": "Highlight",
+          "value": "Stafida"
+        },
+        {
+          "label": "Paragraph",
+          "value": "— structure, foundation, and guided growth in building strong analytical, academic, and professional capabilities; and"
+        },
+        {
+          "label": "Highlight",
+          "value": "Analytica"
+        },
+        {
+          "label": "Paragraph",
+          "value": "— data science, statistical rigor, and evidence-based decision-making delivering precision, insight, and innovation."
+        },
+        {
+          "label": "Highlight",
+          "value": "S"
+        },
+        {
+          "label": "Label",
+          "value": "tafida — Structure & Growth"
+        },
+        {
+          "label": "Highlight",
+          "value": "A"
+        },
+        {
+          "label": "Label",
+          "value": "nalytica — Data & Insight"
+        },
+        {
+          "label": "Link text",
+          "value": "Back to About Overview"
+        },
+        {
+          "label": "Label",
+          "value": "Mission"
+        },
+        {
+          "label": "Main heading",
+          "value": "Our Mission"
+        },
+        {
+          "label": "Paragraph",
+          "value": "To provide innovative research, actuarial, insurance, and educational solutions that empower individuals, organizations, and communities through data, knowledge, and risk intelligence."
+        },
+        {
+          "label": "Subheading",
+          "value": "How We Deliver On It"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Every engagement — from a single-ward survey to a national actuarial valuation — is guided by this mission: rigorous methodology, transparent reporting, and outcomes that organizations and communities can act on with confidence."
+        },
+        {
+          "label": "Link text",
+          "value": "Back to About Overview"
+        },
+        {
+          "label": "Label",
+          "value": "Objective"
+        },
+        {
+          "label": "Main heading",
+          "value": "Our Objective"
+        },
+        {
+          "label": "Paragraph",
+          "value": "To be a leading multidisciplinary analytics and knowledge solutions firm in Africa, recognized for excellence in research, risk management, and education."
+        },
+        {
+          "label": "Subheading",
+          "value": "Where We're Headed"
+        },
+        {
+          "label": "Paragraph",
+          "value": "We're building toward nationwide and continental reach — scaling our research, actuarial, and education capacity so that organizations anywhere in Africa can access credible, locally-grounded intelligence at global standards."
+        },
+        {
+          "label": "Link text",
+          "value": "Back to About Overview"
+        },
+        {
+          "label": "Label",
+          "value": "Core Values"
+        },
+        {
+          "label": "Main heading",
+          "value": "What Guides Our Work"
+        },
+        {
+          "label": "Paragraph",
+          "value": "The principles behind every engagement, every report, and every recommendation we deliver."
+        },
+        {
+          "label": "Text",
+          "value": "Integrity"
+        },
+        {
+          "label": "Paragraph",
+          "value": "We report what the data shows — not what's convenient. Honest findings, even when they're inconvenient, build the trust our clients depend on."
+        },
+        {
+          "label": "Text",
+          "value": "Rigor"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Every methodology is disciplined and defensible — from sampling design to statistical analysis — because credible intelligence demands credible process."
+        },
+        {
+          "label": "Text",
+          "value": "Community"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Our grassroots networks across Kenya's 47 counties aren't just data sources — they're communities we engage with respect and accountability."
+        },
+        {
+          "label": "Text",
+          "value": "Innovation"
+        },
+        {
+          "label": "Paragraph",
+          "value": "We continually adopt modern tools — CAPI, GPS verification, real-time dashboards — to deliver faster, more accurate intelligence."
+        },
+        {
+          "label": "Text",
+          "value": "Partnership"
+        },
+        {
+          "label": "Paragraph",
+          "value": "We see every engagement as a partnership, not a transaction — staying invested in outcomes long after the report is delivered."
+        },
+        {
+          "label": "Text",
+          "value": "Knowledge-Sharing"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Through our Education & Capacity division, we invest in building analytical and actuarial skills across Kenya's next generation."
+        },
+        {
+          "label": "Link text",
+          "value": "Back to About Overview"
+        },
+        {
+          "label": "Label",
+          "value": "Our Advantage"
+        },
+        {
+          "label": "Main heading",
+          "value": "Why Choose Stafida Analytica?"
+        },
+        {
+          "label": "Paragraph",
+          "value": "We deliver not just data — but intelligence, strategy, and impact."
+        },
+        {
+          "label": "Text",
+          "value": "Deep Grassroots Networks"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Extensive field networks across all 47 counties of Kenya, enabling rapid deployment and community-level data collection."
+        },
+        {
+          "label": "Text",
+          "value": "Integrated Multi-Disciplinary Expertise"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Research, actuarial science, insurance, and education unified — providing holistic solutions no single-discipline firm can match."
+        },
+        {
+          "label": "Text",
+          "value": "Strong Quality Assurance"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Rigorous quality control at every stage — from design to final reporting — ensuring accurate, reliable, and credible outputs."
+        },
+        {
+          "label": "Text",
+          "value": "Technology-Driven Approach"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Modern CAPI tools, GPS verification, real-time dashboards, and advanced analytics platforms for high-efficiency research."
+        },
+        {
+          "label": "Text",
+          "value": "Scalable: Ward to National"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Our packages scale from a single ward to multi-county and full national coverage with consistent quality and competitive pricing."
+        },
+        {
+          "label": "Text",
+          "value": "Actionable Insights, Not Just Data"
+        },
+        {
+          "label": "Paragraph",
+          "value": "We deliver interpretation, strategic recommendations, and decision-support tools — not raw data dumps. Intelligence that drives action."
+        }
+      ],
+      "sections": [
+        {
+          "title": "About Us",
+          "key": "about",
+          "count": 17
+        },
+        {
+          "title": "Company Overview",
+          "key": "company-overview",
+          "count": 5
+        },
+        {
+          "title": "Our Foundation",
+          "key": "our-foundation",
+          "count": 14
+        },
+        {
+          "title": "Mission",
+          "key": "mission",
+          "count": 6
+        },
+        {
+          "title": "Objective",
+          "key": "objective",
+          "count": 6
+        },
+        {
+          "title": "Core Values",
+          "key": "core-values",
+          "count": 16
+        },
+        {
+          "title": "Our Advantage",
+          "key": "our-advantage",
+          "count": 16
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact Us | Stafida Analytica Limited",
+      "description": "Get in touch with Stafida Analytica Limited for research, actuarial, insurance, and education services.",
+      "fields": [
+        {
+          "label": "Label",
+          "value": "Get In Touch"
+        },
+        {
+          "label": "Main heading",
+          "value": "Let's Work Together"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Have a project in mind? Our team is ready to discuss your research, actuarial, insurance, or education needs."
+        },
+        {
+          "label": "Paragraph",
+          "value": "For payment instructions or an invoice,"
+        },
+        {
+          "label": "Text",
+          "value": "Phone"
+        },
+        {
+          "label": "Text",
+          "value": "Email"
+        },
+        {
+          "label": "Text",
+          "value": "Website"
+        },
+        {
+          "label": "Text",
+          "value": "Address"
+        },
+        {
+          "label": "Text",
+          "value": "We Serve"
+        },
+        {
+          "label": "Label",
+          "value": "NGOs"
+        },
+        {
+          "label": "Label",
+          "value": "Universities"
+        },
+        {
+          "label": "Label",
+          "value": "Corporates"
+        },
+        {
+          "label": "Label",
+          "value": "Government"
+        },
+        {
+          "label": "Label",
+          "value": "Political Clients"
+        },
+        {
+          "label": "Label",
+          "value": "Insurance Clients"
+        },
+        {
+          "label": "Label",
+          "value": "Students"
+        },
+        {
+          "label": "Label",
+          "value": "SMEs"
+        }
+      ]
+    },
+    "index": {
+      "title": "Stafida Analytica Limited | Research · Actuarial · Insurance · Education",
+      "description": "A multidisciplinary analytics and knowledge solutions firm delivering research, actuarial, insurance, and education services across Kenya and Africa.",
+      "fields": [
+        {
+          "label": "Label",
+          "value": "Data. Risk. Knowledge. Solutions."
+        },
+        {
+          "label": "Main heading",
+          "value": "Empowering"
+        },
+        {
+          "label": "Emphasis",
+          "value": "Insight."
+        },
+        {
+          "label": "Main heading",
+          "value": "Securing Futures."
+        },
+        {
+          "label": "Main heading",
+          "value": "Building Knowledge."
+        },
+        {
+          "label": "Paragraph",
+          "value": "A multidisciplinary analytics and knowledge solutions firm delivering research, actuarial, insurance, and education services across Kenya and Africa."
+        },
+        {
+          "label": "Link text",
+          "value": "Request a Proposal"
+        },
+        {
+          "label": "Link text",
+          "value": "Explore Services"
+        },
+        {
+          "label": "Label",
+          "value": "Research & Intelligence Division · SARID"
+        },
+        {
+          "label": "Heading",
+          "value": "Multi-Ward"
+        },
+        {
+          "label": "Emphasis",
+          "value": "Market Research"
+        },
+        {
+          "label": "Heading",
+          "value": "& Survey Services"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Scalable research packages from a single ward to national coverage — delivering credible, GPS-verified, real-time data for businesses, NGOs, and government."
+        },
+        {
+          "label": "Link text",
+          "value": "View Pricing Packages"
+        },
+        {
+          "label": "Link text",
+          "value": "About SARID"
+        },
+        {
+          "label": "Label",
+          "value": "Stafida Shield · Student Centre · Actuarial"
+        },
+        {
+          "label": "Heading",
+          "value": "Three"
+        },
+        {
+          "label": "Emphasis",
+          "value": "Divisions."
+        },
+        {
+          "label": "Heading",
+          "value": "One Integrated"
+        },
+        {
+          "label": "Heading",
+          "value": "Intelligence Firm."
+        },
+        {
+          "label": "Paragraph",
+          "value": "Insurance advisory, actuarial consultancy, academic tutoring and mentorship — all under one roof, tailored to meet the needs of individuals, institutions, and organizations."
+        },
+        {
+          "label": "Link text",
+          "value": "Our Divisions"
+        },
+        {
+          "label": "Link text",
+          "value": "Talk to Us"
+        },
+        {
+          "label": "Figure",
+          "value": "47"
+        },
+        {
+          "label": "Label",
+          "value": "Counties Covered"
+        },
+        {
+          "label": "Figure",
+          "value": "500+"
+        },
+        {
+          "label": "Label",
+          "value": "Max Respondents/Ward"
+        },
+        {
+          "label": "Figure",
+          "value": "3"
+        },
+        {
+          "label": "Label",
+          "value": "Core Divisions"
+        },
+        {
+          "label": "Figure",
+          "value": "30"
+        },
+        {
+          "label": "Label",
+          "value": "% Max Volume Discount"
+        },
+        {
+          "label": "Figure",
+          "value": "How We Work"
+        },
+        {
+          "label": "Heading",
+          "value": "From Request to Results"
+        },
+        {
+          "label": "Paragraph",
+          "value": "A streamlined process — every engagement follows the same disciplined standard, whether it's one ward or all 47 counties."
+        },
+        {
+          "label": "Highlight",
+          "value": "Request & Scope"
+        },
+        {
+          "label": "List item",
+          "value": "You submit a proposal request — we define geography, sample size, and timeline."
+        },
+        {
+          "label": "Highlight",
+          "value": "Field Data Collection"
+        },
+        {
+          "label": "List item",
+          "value": "Local enumerators deploy with mobile CAPI tools and GPS verification."
+        },
+        {
+          "label": "Highlight",
+          "value": "QA & Analysis"
+        },
+        {
+          "label": "List item",
+          "value": "Data cleaning, validation, and statistical analysis using trusted tools."
+        },
+        {
+          "label": "Highlight",
+          "value": "Delivery & Insight"
+        },
+        {
+          "label": "List item",
+          "value": "Dashboards, reports, and strategic recommendations — ready to act on."
+        },
+        {
+          "label": "Section label",
+          "value": "LATEST UPDATES"
+        },
+        {
+          "label": "List item",
+          "value": "Stafida Analytica delivers nationwide market research coverage across all 47 counties of Kenya"
+        },
+        {
+          "label": "List item",
+          "value": "New: Gold Ward Intelligence Suite — 400–500 respondents, Power BI dashboards & GIS mapping"
+        },
+        {
+          "label": "List item",
+          "value": "Multi-ward discounts available: up to 30% OFF for 10+ ward surveys"
+        },
+        {
+          "label": "List item",
+          "value": "Stafida Shield Insurance Agency — comprehensive risk assessment and policy placement services"
+        },
+        {
+          "label": "List item",
+          "value": "Stafida Student Centre — Grade 6 to University tutoring, mentorship & research support"
+        },
+        {
+          "label": "List item",
+          "value": "Contact us: +254 727 262 321 | info@stafidaanalytica.com | Upper Hill, Nairobi"
+        }
+      ]
+    },
+    "insights": {
+      "title": "Insights | Stafida Analytica Limited",
+      "description": "Latest insights, articles, and updates from Stafida Analytica Limited.",
+      "fields": [
+        {
+          "label": "Label",
+          "value": "Research Insights"
+        },
+        {
+          "label": "Main heading",
+          "value": "Latest Insights & Publications"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Contact our research team to request a publication."
+        },
+        {
+          "label": "Paragraph",
+          "value": "We Work With"
+        },
+        {
+          "label": "Text",
+          "value": "Universities & Research Institutions"
+        },
+        {
+          "label": "Text",
+          "value": "NGOs & Development Partners"
+        },
+        {
+          "label": "Text",
+          "value": "Corporations & SMEs"
+        },
+        {
+          "label": "Text",
+          "value": "Government Institutions"
+        },
+        {
+          "label": "Text",
+          "value": "Political Stakeholders"
+        },
+        {
+          "label": "Text",
+          "value": "Insurance Clients"
+        },
+        {
+          "label": "Heading",
+          "value": "Ready to Partner with Stafida Analytica?"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Let's collaborate on impactful research, risk intelligence, and knowledge solutions for your organization."
+        },
+        {
+          "label": "Link text",
+          "value": "Request a Quotation"
+        },
+        {
+          "label": "Link text",
+          "value": "Talk to Us Today"
+        }
+      ]
+    },
+    "packages": {
+      "title": "Packages & Pricing | Stafida Analytica Limited",
+      "description": "Scalable ward, county, and national research packages plus optional add-on services from Stafida Analytica Limited.",
+      "fields": [
+        {
+          "label": "Label",
+          "value": "Pricing Guide"
+        },
+        {
+          "label": "Main heading",
+          "value": "Multi-Ward Research Packages"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Scalable, professional packages for businesses, NGOs, government, and political stakeholders seeking credible intelligence at ward, county and national levels."
+        },
+        {
+          "label": "Label",
+          "value": "Every Package Includes"
+        },
+        {
+          "label": "Heading",
+          "value": "What's Always Included"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Mobile Data Collection (CAPI)"
+        },
+        {
+          "label": "Paragraph",
+          "value": "GPS Verification & Time-Stamping"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Local Enumerator Recruitment"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Community Entry & Chief Notifications"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Real-Time Data Monitoring & Dashboards"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Data Cleaning & Validation"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Professional Reporting & Insights"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Project Management & Supervision"
+        },
+        {
+          "label": "Label",
+          "value": "Optional Services"
+        },
+        {
+          "label": "Heading",
+          "value": "Add-On Services"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Enhance any package with specialized services tailored to your specific project needs."
+        }
+      ]
+    },
+    "services": {
+      "title": "Our Services | Stafida Analytica Limited",
+      "description": "Research & analytics, insurance & actuarial, and education & training services from Stafida Analytica Limited.",
+      "fields": [
+        {
+          "label": "Label",
+          "value": "What We Offer"
+        },
+        {
+          "label": "Main heading",
+          "value": "Full-Spectrum Service Portfolio"
+        },
+        {
+          "label": "Paragraph",
+          "value": "From field data collection to advanced analytics, from actuarial modeling to classroom tutoring — comprehensive and customized."
+        },
+        {
+          "label": "Subheading",
+          "value": "Surveys & Opinion Polling"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Quantitative CAPI surveys, telephone interviews (CATI), focus group discussions, and key informant interviews with GPS verification and real-time monitoring."
+        },
+        {
+          "label": "Link text",
+          "value": "View Division"
+        },
+        {
+          "label": "Subheading",
+          "value": "Market Research & Intelligence"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Consumer behavior studies, brand perception, product testing, market entry feasibility, and competitive analysis tailored for the Kenyan and African market."
+        },
+        {
+          "label": "Link text",
+          "value": "View Division"
+        },
+        {
+          "label": "Subheading",
+          "value": "Academic Research & Thesis Support"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Thesis and dissertation writing, proposal development, data analysis, plagiarism checking, and journal publication support for students and scholars."
+        },
+        {
+          "label": "Link text",
+          "value": "View Division"
+        },
+        {
+          "label": "Subheading",
+          "value": "Monitoring & Evaluation"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Baseline, midline, and endline surveys. Impact assessments, program evaluations, and performance measurement frameworks for NGOs and development partners."
+        },
+        {
+          "label": "Link text",
+          "value": "View Division"
+        },
+        {
+          "label": "Subheading",
+          "value": "Data Analytics & Dashboards"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Advanced statistical analysis using Python, R, SPSS, Stata, SAS, Tableau and Power BI. Interactive dashboards and GIS mapping with actionable insights."
+        },
+        {
+          "label": "Link text",
+          "value": "View Division"
+        },
+        {
+          "label": "Subheading",
+          "value": "Insurance & Actuarial Services"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Risk modeling, insurance advisory and brokerage, actuarial pricing and reserving, pension analysis, and financial risk consulting through Stafida Shield."
+        },
+        {
+          "label": "Link text",
+          "value": "View Division"
+        },
+        {
+          "label": "Subheading",
+          "value": "Education & Academic Support"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Grade 6 to University tutoring, exam preparation, research support, proposal development, and digital literacy training through Stafida Student Centre."
+        },
+        {
+          "label": "Link text",
+          "value": "View Division"
+        },
+        {
+          "label": "Label",
+          "value": "47"
+        },
+        {
+          "label": "Text",
+          "value": "Counties with Field Network"
+        },
+        {
+          "label": "Label",
+          "value": "500+"
+        },
+        {
+          "label": "Text",
+          "value": "Max Respondents Per Ward"
+        },
+        {
+          "label": "Label",
+          "value": "30"
+        },
+        {
+          "label": "Text",
+          "value": "% Volume Discount (10+ Wards)"
+        },
+        {
+          "label": "Label",
+          "value": "3"
+        },
+        {
+          "label": "Text",
+          "value": "Integrated Divisions"
+        },
+        {
+          "label": "Link text",
+          "value": "Back to About Overview"
+        },
+        {
+          "label": "Label",
+          "value": "Our Divisions"
+        },
+        {
+          "label": "Main heading",
+          "value": "Three Divisions. One Integrated Firm."
+        },
+        {
+          "label": "Paragraph",
+          "value": "Research & Intelligence, Insurance & Actuarial, and Education & Capacity Development — unified under one institution, working together to deliver holistic solutions."
+        },
+        {
+          "label": "Subheading",
+          "value": "Stafida Analytica Research & Intelligence Division"
+        },
+        {
+          "label": "Paragraph",
+          "value": "SARID is a specialized unit dedicated to delivering high-quality, statistically valid, and decision-oriented research solutions — transforming raw data into actionable intelligence."
+        },
+        {
+          "label": "Text",
+          "value": "SARID · Data that Informs. Insights that Transform."
+        },
+        {
+          "label": "Text",
+          "value": "500+"
+        },
+        {
+          "label": "Text",
+          "value": "Max Respondents"
+        },
+        {
+          "label": "Text",
+          "value": "47"
+        },
+        {
+          "label": "Text",
+          "value": "Counties"
+        },
+        {
+          "label": "Subheading",
+          "value": "Core Service Areas"
+        },
+        {
+          "label": "List item",
+          "value": "Public opinion polling & political sentiment tracking"
+        },
+        {
+          "label": "List item",
+          "value": "Market research & consumer intelligence studies"
+        },
+        {
+          "label": "List item",
+          "value": "Monitoring & Evaluation (M&E) for NGOs and donors"
+        },
+        {
+          "label": "List item",
+          "value": "Real-time dashboards, GPS-verified data & GIS mapping"
+        },
+        {
+          "label": "List item",
+          "value": "Full academic research support — thesis to publication"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Full descriptions and pricing: see the"
+        },
+        {
+          "label": "Link text",
+          "value": "Research & Intelligence service page"
+        },
+        {
+          "label": "Subheading",
+          "value": "Public Opinion Polling"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Governance & political sentiment analysis, public perception studies, social issue tracking across wards, counties and nationally."
+        },
+        {
+          "label": "Subheading",
+          "value": "Market Research & Consumer Intelligence"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Customer behavior studies, brand awareness, product testing, market entry and feasibility studies."
+        },
+        {
+          "label": "Subheading",
+          "value": "Monitoring & Evaluation (M&E)"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Baseline, midline & endline surveys. Impact assessments for NGOs and development partners."
+        },
+        {
+          "label": "Subheading",
+          "value": "Real-Time Dashboards & GIS Mapping"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Interactive Power BI / Tableau dashboards, GPS-verified data, and spatial analysis."
+        },
+        {
+          "label": "Label",
+          "value": "SARID · Academic Research Support"
+        },
+        {
+          "label": "Subheading",
+          "value": "Thesis, Dissertation & Publication Support"
+        },
+        {
+          "label": "Paragraph",
+          "value": "For students, scholars, and institutions — end-to-end support from proposal to published paper, delivered with academic integrity and confidentiality."
+        },
+        {
+          "label": "Subheading",
+          "value": "Proposal & Writing"
+        },
+        {
+          "label": "List item",
+          "value": "Thesis Proposal Development"
+        },
+        {
+          "label": "Label",
+          "value": "Concept, literature review, methodology, objectives, budget & timeline"
+        },
+        {
+          "label": "List item",
+          "value": "Full Thesis / Dissertation Writing"
+        },
+        {
+          "label": "Label",
+          "value": "Chapters 1–5: Introduction through Conclusion"
+        },
+        {
+          "label": "List item",
+          "value": "Literature Review Only"
+        },
+        {
+          "label": "Label",
+          "value": "Comprehensive thematic review of scholarly sources"
+        },
+        {
+          "label": "List item",
+          "value": "Research Proposal — Grant / Funding"
+        },
+        {
+          "label": "Label",
+          "value": "Executive summary, rationale, methodology & budget"
+        },
+        {
+          "label": "Subheading",
+          "value": "Data & Analysis"
+        },
+        {
+          "label": "List item",
+          "value": "Primary Data Collection"
+        },
+        {
+          "label": "Label",
+          "value": "Survey design, fieldwork, CAPI capture, GPS verification, cleaning & coding"
+        },
+        {
+          "label": "List item",
+          "value": "Data Analysis & Statistical Reporting"
+        },
+        {
+          "label": "Label",
+          "value": "SPSS / STATA / R / Excel — descriptive, inferential & regression analysis"
+        },
+        {
+          "label": "List item",
+          "value": "Results Interpretation Report"
+        },
+        {
+          "label": "Label",
+          "value": "Narrative findings, charts, tables, executive summary & recommendations"
+        },
+        {
+          "label": "List item",
+          "value": "Statistical Consultation"
+        },
+        {
+          "label": "Label",
+          "value": "Per-hour guidance on design, analysis & interpretation"
+        },
+        {
+          "label": "Subheading",
+          "value": "Quality & Publication"
+        },
+        {
+          "label": "List item",
+          "value": "Plagiarism Checking"
+        },
+        {
+          "label": "Label",
+          "value": "Turnitin / iThenticate similarity check & detailed report"
+        },
+        {
+          "label": "List item",
+          "value": "Plagiarism Correction & Paraphrasing"
+        },
+        {
+          "label": "Label",
+          "value": "Rewriting flagged sections; similarity guaranteed below 20%"
+        },
+        {
+          "label": "List item",
+          "value": "Academic Paper / Journal Article Writing"
+        },
+        {
+          "label": "Label",
+          "value": "Structured per target journal; APA / MLA / Chicago formatting"
+        },
+        {
+          "label": "List item",
+          "value": "Publication Support & Submission"
+        },
+        {
+          "label": "Label",
+          "value": "Formatting, journal selection, cover letter & submission assistance"
+        },
+        {
+          "label": "List item",
+          "value": "Peer Review Response & Revision"
+        },
+        {
+          "label": "Label",
+          "value": "Addressing reviewer comments; revisions for acceptance"
+        },
+        {
+          "label": "Link text",
+          "value": "Request Academic Support"
+        },
+        {
+          "label": "Subheading",
+          "value": "Insurance & Actuarial Division"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Stafida Shield Insurance Agency — providing financial security through risk intelligence, actuarial modeling, and comprehensive insurance advisory services."
+        },
+        {
+          "label": "Text",
+          "value": "Stafida Shield · Financial Security Through Risk Intelligence"
+        },
+        {
+          "label": "Text",
+          "value": "Risk"
+        },
+        {
+          "label": "Text",
+          "value": "Modeling"
+        },
+        {
+          "label": "Text",
+          "value": "360°"
+        },
+        {
+          "label": "Text",
+          "value": "Coverage"
+        },
+        {
+          "label": "Subheading",
+          "value": "Actuarial & Insurance Services"
+        },
+        {
+          "label": "List item",
+          "value": "Actuarial pricing, reserving & technical reporting"
+        },
+        {
+          "label": "List item",
+          "value": "Insurance advisory & brokerage for individuals and corporates"
+        },
+        {
+          "label": "List item",
+          "value": "Pension fund valuations & retirement benefit analysis"
+        },
+        {
+          "label": "List item",
+          "value": "Quantitative risk modeling & stress testing"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Full descriptions and pricing: see the"
+        },
+        {
+          "label": "Link text",
+          "value": "Insurance & Actuarial service page"
+        },
+        {
+          "label": "Subheading",
+          "value": "Actuarial Pricing & Reserving"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Insurance product pricing, claims reserving, experience analysis, and technical pricing reports."
+        },
+        {
+          "label": "Subheading",
+          "value": "Insurance Advisory & Brokerage"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Policy sourcing and placement, risk assessment and coverage planning for individuals and corporates."
+        },
+        {
+          "label": "Subheading",
+          "value": "Pension & Financial Risk Analysis"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Pension fund actuarial valuations, asset-liability management, and retirement benefit analysis."
+        },
+        {
+          "label": "Subheading",
+          "value": "Quantitative Risk Modeling"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Advanced mathematical models for risk quantification, scenario analysis, and stress testing."
+        },
+        {
+          "label": "Subheading",
+          "value": "Education & Capacity Development"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Stafida Student Centre — empowering learners through structured guidance, practical skills, and academic mentorship from Grade 6 to University level."
+        },
+        {
+          "label": "Text",
+          "value": "Stafida Student Centre · Empowering Learners"
+        },
+        {
+          "label": "Text",
+          "value": "Gr.6–Uni"
+        },
+        {
+          "label": "Text",
+          "value": "All Levels"
+        },
+        {
+          "label": "Text",
+          "value": "360°"
+        },
+        {
+          "label": "Text",
+          "value": "Support"
+        },
+        {
+          "label": "Subheading",
+          "value": "Education & Training Services"
+        },
+        {
+          "label": "List item",
+          "value": "Academic tutoring from Grade 6 through University level"
+        },
+        {
+          "label": "List item",
+          "value": "Exam preparation for KCPE, KCSE & professional certifications"
+        },
+        {
+          "label": "List item",
+          "value": "Research & project support, including proposal writing"
+        },
+        {
+          "label": "List item",
+          "value": "Digital literacy & life skills training"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Full descriptions and pricing: see the"
+        },
+        {
+          "label": "Link text",
+          "value": "Education & Training service page"
+        },
+        {
+          "label": "Subheading",
+          "value": "Academic Tutoring (Grade 6–University)"
+        },
+        {
+          "label": "Paragraph",
+          "value": "CBC, KCSE, and university-level coaching in mathematics, sciences, languages, and social studies."
+        },
+        {
+          "label": "Subheading",
+          "value": "Exam Preparation & Coaching"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Targeted preparation for KCPE, KCSE, university exams and professional certifications."
+        },
+        {
+          "label": "Subheading",
+          "value": "Research & Project Support"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Undergraduate and postgraduate research support, proposal writing, data analysis, and thesis assistance."
+        },
+        {
+          "label": "Subheading",
+          "value": "Digital Literacy & Life Skills"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Practical digital training, computer skills, and life skills programs for the modern economy."
+        },
+        {
+          "label": "Link text",
+          "value": "Back to Our Divisions"
+        },
+        {
+          "label": "Label",
+          "value": "SARID · Data that Informs. Insights that Transform."
+        },
+        {
+          "label": "Main heading",
+          "value": "Research & Intelligence Division"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Stafida Analytica Research & Intelligence Division (SARID) is a specialized unit dedicated to delivering high-quality, statistically valid, and decision-oriented research solutions — transforming raw data into actionable intelligence for businesses, NGOs, government, and academic institutions across Kenya and Africa."
+        },
+        {
+          "label": "Label",
+          "value": "500+"
+        },
+        {
+          "label": "Text",
+          "value": "Max Respondents"
+        },
+        {
+          "label": "Label",
+          "value": "47"
+        },
+        {
+          "label": "Text",
+          "value": "Counties Covered"
+        },
+        {
+          "label": "Label",
+          "value": "17"
+        },
+        {
+          "label": "Text",
+          "value": "Total Services"
+        },
+        {
+          "label": "Heading",
+          "value": "Market & Field Research Services"
+        },
+        {
+          "label": "Subheading",
+          "value": "Public Opinion Polling"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Governance & political sentiment analysis, public perception studies, social issue tracking across wards, counties and nationally."
+        },
+        {
+          "label": "Subheading",
+          "value": "Market Research & Consumer Intelligence"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Customer behavior studies, brand awareness, product testing, market entry and feasibility studies."
+        },
+        {
+          "label": "Subheading",
+          "value": "Monitoring & Evaluation (M&E)"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Baseline, midline & endline surveys. Impact assessments for NGOs and development partners."
+        },
+        {
+          "label": "Subheading",
+          "value": "Real-Time Dashboards & GIS Mapping"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Interactive Power BI / Tableau dashboards, GPS-verified data, and spatial analysis."
+        },
+        {
+          "label": "Heading",
+          "value": "Academic Research Support"
+        },
+        {
+          "label": "Paragraph",
+          "value": "For students, scholars, and institutions — end-to-end support from proposal to published paper, delivered with academic integrity and confidentiality."
+        },
+        {
+          "label": "Subheading",
+          "value": "Proposal & Writing"
+        },
+        {
+          "label": "List item",
+          "value": "Thesis Proposal Development"
+        },
+        {
+          "label": "Label",
+          "value": "Concept, literature review, methodology, objectives, budget & timeline"
+        },
+        {
+          "label": "List item",
+          "value": "Full Thesis / Dissertation Writing"
+        },
+        {
+          "label": "Label",
+          "value": "Chapters 1–5: Introduction through Conclusion"
+        },
+        {
+          "label": "List item",
+          "value": "Literature Review Only"
+        },
+        {
+          "label": "Label",
+          "value": "Comprehensive thematic review of scholarly sources"
+        },
+        {
+          "label": "List item",
+          "value": "Research Proposal — Grant / Funding"
+        },
+        {
+          "label": "Label",
+          "value": "Executive summary, rationale, methodology & budget"
+        },
+        {
+          "label": "Subheading",
+          "value": "Data & Analysis"
+        },
+        {
+          "label": "List item",
+          "value": "Primary Data Collection"
+        },
+        {
+          "label": "Label",
+          "value": "Survey design, fieldwork, CAPI capture, GPS verification, cleaning & coding"
+        },
+        {
+          "label": "List item",
+          "value": "Data Analysis & Statistical Reporting"
+        },
+        {
+          "label": "Label",
+          "value": "SPSS / STATA / R / Excel — descriptive, inferential & regression analysis"
+        },
+        {
+          "label": "List item",
+          "value": "Results Interpretation Report"
+        },
+        {
+          "label": "Label",
+          "value": "Narrative findings, charts, tables, executive summary & recommendations"
+        },
+        {
+          "label": "List item",
+          "value": "Statistical Consultation"
+        },
+        {
+          "label": "Label",
+          "value": "Per-hour guidance on design, analysis & interpretation"
+        },
+        {
+          "label": "Subheading",
+          "value": "Quality & Publication"
+        },
+        {
+          "label": "List item",
+          "value": "Plagiarism Checking"
+        },
+        {
+          "label": "Label",
+          "value": "Turnitin / iThenticate similarity check & detailed report"
+        },
+        {
+          "label": "List item",
+          "value": "Plagiarism Correction & Paraphrasing"
+        },
+        {
+          "label": "Label",
+          "value": "Rewriting flagged sections; similarity guaranteed below 20%"
+        },
+        {
+          "label": "List item",
+          "value": "Academic Paper / Journal Article Writing"
+        },
+        {
+          "label": "Label",
+          "value": "Structured per target journal; APA / MLA / Chicago formatting"
+        },
+        {
+          "label": "List item",
+          "value": "Publication Support & Submission"
+        },
+        {
+          "label": "Label",
+          "value": "Formatting, journal selection, cover letter & submission assistance"
+        },
+        {
+          "label": "List item",
+          "value": "Peer Review Response & Revision"
+        },
+        {
+          "label": "Label",
+          "value": "Addressing reviewer comments; revisions for acceptance"
+        },
+        {
+          "label": "Subheading",
+          "value": "Ready to start your research project?"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Request a proposal or an invoice tailored to your study, survey, or academic project."
+        },
+        {
+          "label": "Link text",
+          "value": "Request a Proposal / Invoice"
+        },
+        {
+          "label": "Link text",
+          "value": "View Pricing Packages"
+        },
+        {
+          "label": "Subheading",
+          "value": "Research Service Documents"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Contact the research team for an invoice or a copy of our standard contract."
+        },
+        {
+          "label": "Subheading",
+          "value": "Request an invoice"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Itemized rate card covering all 14 research & academic services."
+        },
+        {
+          "label": "Subheading",
+          "value": "Request a contract"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Scope of work, deliverables, payment terms, and client obligations."
+        },
+        {
+          "label": "Link text",
+          "value": "Back to Our Divisions"
+        },
+        {
+          "label": "Label",
+          "value": "Stafida Shield · Financial Security Through Risk Intelligence"
+        },
+        {
+          "label": "Main heading",
+          "value": "Insurance & Actuarial Division"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Stafida Shield Insurance Agency provides financial security through risk intelligence, actuarial modeling, and comprehensive insurance advisory services — serving individuals, corporates, and institutions across Kenya."
+        },
+        {
+          "label": "Label",
+          "value": "Risk"
+        },
+        {
+          "label": "Text",
+          "value": "Modeling"
+        },
+        {
+          "label": "Label",
+          "value": "360°"
+        },
+        {
+          "label": "Text",
+          "value": "Coverage"
+        },
+        {
+          "label": "Label",
+          "value": "4"
+        },
+        {
+          "label": "Text",
+          "value": "Service Areas"
+        },
+        {
+          "label": "Heading",
+          "value": "Actuarial & Insurance Services"
+        },
+        {
+          "label": "Subheading",
+          "value": "Actuarial Pricing & Reserving"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Insurance product pricing, claims reserving, experience analysis, and technical pricing reports."
+        },
+        {
+          "label": "Subheading",
+          "value": "Insurance Advisory & Brokerage"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Policy sourcing and placement, risk assessment and coverage planning for individuals and corporates."
+        },
+        {
+          "label": "Subheading",
+          "value": "Pension & Financial Risk Analysis"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Pension fund actuarial valuations, asset-liability management, and retirement benefit analysis."
+        },
+        {
+          "label": "Subheading",
+          "value": "Quantitative Risk Modeling"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Advanced mathematical models for risk quantification, scenario analysis, and stress testing."
+        },
+        {
+          "label": "Subheading",
+          "value": "Need actuarial or insurance advisory support?"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Request a proposal or an invoice tailored to your risk modeling, pricing, or coverage needs."
+        },
+        {
+          "label": "Link text",
+          "value": "Request a Proposal / Invoice"
+        },
+        {
+          "label": "Link text",
+          "value": "View All Services"
+        },
+        {
+          "label": "Link text",
+          "value": "Back to Our Divisions"
+        },
+        {
+          "label": "Label",
+          "value": "Stafida Student Centre · Empowering Learners"
+        },
+        {
+          "label": "Main heading",
+          "value": "Education & Capacity Development"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Stafida Student Centre empowers learners through structured guidance, practical skills, and academic mentorship — from Grade 6 through University level, and into professional capacity building."
+        },
+        {
+          "label": "Label",
+          "value": "Gr.6–Uni"
+        },
+        {
+          "label": "Text",
+          "value": "All Levels"
+        },
+        {
+          "label": "Label",
+          "value": "360°"
+        },
+        {
+          "label": "Text",
+          "value": "Support"
+        },
+        {
+          "label": "Label",
+          "value": "4"
+        },
+        {
+          "label": "Text",
+          "value": "Service Areas"
+        },
+        {
+          "label": "Heading",
+          "value": "Education & Training Services"
+        },
+        {
+          "label": "Subheading",
+          "value": "Academic Tutoring (Grade 6–University)"
+        },
+        {
+          "label": "Paragraph",
+          "value": "CBC, KCSE, and university-level coaching in mathematics, sciences, languages, and social studies."
+        },
+        {
+          "label": "Subheading",
+          "value": "Exam Preparation & Coaching"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Targeted preparation for KCPE, KCSE, university exams and professional certifications."
+        },
+        {
+          "label": "Subheading",
+          "value": "Research & Project Support"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Undergraduate and postgraduate research support, proposal writing, data analysis, and thesis assistance."
+        },
+        {
+          "label": "Subheading",
+          "value": "Digital Literacy & Life Skills"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Practical digital training, computer skills, and life skills programs for the modern economy."
+        },
+        {
+          "label": "Subheading",
+          "value": "Looking for tutoring or academic mentorship?"
+        },
+        {
+          "label": "Paragraph",
+          "value": "Request a proposal or an invoice for individual tutoring, group programs, or institutional partnerships."
+        },
+        {
+          "label": "Link text",
+          "value": "Request a Proposal / Invoice"
+        },
+        {
+          "label": "Link text",
+          "value": "View All Services"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Services",
+          "key": "services",
+          "count": 32
+        },
+        {
+          "title": "Our Divisions",
+          "key": "our-divisions",
+          "count": 104
+        },
+        {
+          "title": "Research & Intelligence",
+          "key": "research-intelligence",
+          "count": 60
+        },
+        {
+          "title": "Insurance & Actuarial",
+          "key": "actuarial-insurance",
+          "count": 23
+        },
+        {
+          "title": "Education & Training",
+          "key": "education-training",
+          "count": 23
+        }
+      ]
+    },
+    "team": {
+      "title": "Our Team | Stafida Analytica Limited",
+      "description": "Meet the staff, leadership, and consultants behind Stafida Analytica Limited.",
+      "fields": [
+        {
+          "label": "Label",
+          "value": "Our People"
+        },
+        {
+          "label": "Main heading",
+          "value": "Meet the Team"
+        },
+        {
+          "label": "Paragraph",
+          "value": "A multidisciplinary team of researchers, actuaries, insurance professionals, and educators driving Stafida Analytica's mission forward."
+        },
+        {
+          "label": "Label",
+          "value": "Associate Network"
+        },
+        {
+          "label": "Heading",
+          "value": "Our Consultants"
+        },
+        {
+          "label": "Paragraph",
+          "value": "A vetted network of associate consultants and subject-matter experts who extend our capacity on specialized engagements."
+        }
+      ]
+    }
+  },
+  "settings": {
+    "email": "info@stafidaanalytica.com",
+    "projects": "projects@stafidaanalytica.com",
+    "phone": "+254 727 262 321",
+    "alternate": "+254 762 800 066",
+    "whatsapp": "254727262321",
+    "location": "Upper Hill, Nairobi, Kenya",
+    "tagline": "A multidisciplinary analytics and knowledge solutions firm delivering research, actuarial, insurance, and education services across Kenya and Africa.",
+    "facebook": "https://www.facebook.com/profile.php?id=61583480368098",
+    "twitter": "https://x.com/StafidaLtd",
+    "linkedin": "https://www.linkedin.com/in/stafida-analytica-limited/",
+    "instagram": "https://www.instagram.com/stafidaanalyticalimited/",
+    "youtube": "https://www.youtube.com/@stafidaanalytica2464",
+    "tiktok": "https://www.tiktok.com/@stafidaanalyticalimited"
+  }
+}
